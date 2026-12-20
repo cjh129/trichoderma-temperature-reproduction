@@ -1,5 +1,7 @@
 # Trichoderma Temperature Reproduction
 
+**Interactive website:** https://cjh129.github.io/trichoderma-temperature-reproduction/
+
 Reproducible reanalysis of the public experiment reported in:
 
 > Di Lelio I, Coppola M, Comite E, et al. *Temperature Differentially Influences the Capacity of Trichoderma Species to Induce Plant Defense Responses in Tomato Against Insect Pests.* Frontiers in Plant Science. 2021;12:678830.  
@@ -17,6 +19,7 @@ This repository also documents where published statistics are not exactly recove
 ## Contents
 
 - [Full Chinese reproduction report](README_reproduction.md)
+- [Interactive website source](index.html)
 - [Analysis code](analysis.py)
 - [Automated tests](test_reproduction.py)
 - [Published versus reproduced values](outputs/published_vs_reproduced.csv)

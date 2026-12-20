@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import math
 from pathlib import Path
 
@@ -878,6 +879,59 @@ def plot_grouped_outcomes(
     plt.close(fig)
 
 
+def dataframe_to_json_records(frame: pd.DataFrame) -> list[dict]:
+    return json.loads(frame.to_json(orient="records", force_ascii=False))
+
+
+def write_web_data(
+    comparison: pd.DataFrame,
+    summaries: pd.DataFrame,
+    radial_stats: pd.DataFrame,
+    cfu_stats: pd.DataFrame,
+    grouped_tests: pd.DataFrame,
+    grouped_posthocs: pd.DataFrame,
+    survival_tests: pd.DataFrame,
+    survival_quality: pd.DataFrame,
+    endpoint_summary: pd.DataFrame,
+    deg_counts: pd.DataFrame,
+) -> None:
+    status_counts = comparison["status"].value_counts().to_dict()
+    payload = {
+        "paper": {
+            "title": (
+                "Temperature Differentially Influences the Capacity of Trichoderma Species "
+                "to Induce Plant Defense Responses in Tomato Against Insect Pests"
+            ),
+            "short_title": "木霉温度效应论文结果复现",
+            "citation": "Di Lelio et al., Frontiers in Plant Science, 2021",
+            "paper_doi": PAPER_DOI,
+            "data_doi": DATA_DOI,
+            "paper_url": f"https://doi.org/{PAPER_DOI}",
+            "data_url": f"https://doi.org/{DATA_DOI}",
+            "skill_url": "https://github.com/cjh129/data-analysis-skill",
+        },
+        "status_counts": {
+            "total": int(len(comparison)),
+            "match": int(status_counts.get("MATCH", 0)),
+            "mismatch": int(status_counts.get("MISMATCH", 0)),
+        },
+        "comparison": dataframe_to_json_records(comparison),
+        "group_summaries": dataframe_to_json_records(summaries),
+        "radial_growth_tests": dataframe_to_json_records(radial_stats),
+        "soil_cfu_tests": dataframe_to_json_records(cfu_stats),
+        "grouped_outcome_tests": dataframe_to_json_records(grouped_tests),
+        "grouped_outcome_posthoc": dataframe_to_json_records(grouped_posthocs),
+        "survival_tests": dataframe_to_json_records(survival_tests),
+        "survival_quality": dataframe_to_json_records(survival_quality),
+        "survival_endpoint_summary": dataframe_to_json_records(endpoint_summary),
+        "transcriptome_counts": dataframe_to_json_records(deg_counts),
+    }
+    (OUT / "web_data.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
 def main() -> None:
     ensure_dirs()
 
@@ -986,6 +1040,18 @@ def main() -> None:
     endpoint_summary.to_csv(OUT / "survival_endpoint_summary.csv", index=False)
     deg_counts.to_csv(OUT / "supplementary_transcriptome_counts.csv", index=False)
     comparison.to_csv(OUT / "published_vs_reproduced.csv", index=False)
+    write_web_data(
+        comparison=comparison,
+        summaries=summaries,
+        radial_stats=radial_stats,
+        cfu_stats=cfu_stats,
+        grouped_tests=grouped_test_frame,
+        grouped_posthocs=grouped_posthoc_frame,
+        survival_tests=survival_tests,
+        survival_quality=survival_quality,
+        endpoint_summary=endpoint_summary,
+        deg_counts=deg_counts,
+    )
 
     plot_radial_and_cfu(radial, cfu, radial_stats)
     plot_survival(curves)

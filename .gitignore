@@ -7,3 +7,5 @@ htmlcov/
 venv/
 .DS_Store
 Thumbs.db
+outputs/preview_*.png
+outputs/website*_preview.png

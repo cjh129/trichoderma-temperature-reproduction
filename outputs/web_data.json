@@ -1,0 +1,1639 @@
+{
+  "paper": {
+    "title": "Temperature Differentially Influences the Capacity of Trichoderma Species to Induce Plant Defense Responses in Tomato Against Insect Pests",
+    "short_title": "木霉温度效应论文结果复现",
+    "citation": "Di Lelio et al., Frontiers in Plant Science, 2021",
+    "paper_doi": "10.3389/fpls.2021.678830",
+    "data_doi": "10.5281/zenodo.7875721",
+    "paper_url": "https://doi.org/10.3389/fpls.2021.678830",
+    "data_url": "https://doi.org/10.5281/zenodo.7875721",
+    "skill_url": "https://github.com/cjh129/data-analysis-skill"
+  },
+  "status_counts": {
+    "total": 36,
+    "match": 20,
+    "mismatch": 16
+  },
+  "comparison": [
+    {
+      "result_id": "radial_growth: 20 C, 24 h",
+      "source": "Table 1 / Results text",
+      "published_value": 1.19,
+      "reproduced_value": 1.1904761905,
+      "relative_difference": 0.0004001601,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: 25 C, 24 h",
+      "source": "Table 1 / Results text",
+      "published_value": 130.85,
+      "reproduced_value": 130.8461538462,
+      "relative_difference": 2.93936e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: all four strain-temperature groups, 24 h",
+      "source": "Table 1 / Results text",
+      "published_value": 122.1,
+      "reproduced_value": 122.1038961039,
+      "relative_difference": 3.19091e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: 20 C, 48 h",
+      "source": "Table 1 / Results text",
+      "published_value": 21.55,
+      "reproduced_value": 21.5517241379,
+      "relative_difference": 8.00064e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: 25 C, 48 h",
+      "source": "Table 1 / Results text",
+      "published_value": 170.97,
+      "reproduced_value": 170.9664804469,
+      "relative_difference": 2.05858e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: all four strain-temperature groups, 48 h",
+      "source": "Table 1 / Results text",
+      "published_value": 157.2,
+      "reproduced_value": 157.2030075188,
+      "relative_difference": 1.91318e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: 20 C, 72 h",
+      "source": "Table 1 / Results text",
+      "published_value": 405.6,
+      "reproduced_value": 405.6,
+      "relative_difference": 1.401464962e-16,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: 25 C, 72 h",
+      "source": "Table 1 / Results text",
+      "published_value": 76.8,
+      "reproduced_value": 76.8,
+      "relative_difference": 0.0,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "radial_growth: all four strain-temperature groups, 72 h",
+      "source": "Table 1 / Results text",
+      "published_value": 130.93,
+      "reproduced_value": 130.9333333333,
+      "relative_difference": 2.54589e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "soil CFU t: P1 vs T22 at 20 C",
+      "source": "Results text / Figure 2",
+      "published_value": 9.88,
+      "reproduced_value": 9.664527551,
+      "relative_difference": 0.0218089523,
+      "status": "MISMATCH",
+      "note": ""
+    },
+    {
+      "result_id": "soil CFU t: T22 vs P1 at 25 C",
+      "source": "Results text / Figure 2",
+      "published_value": 14.632,
+      "reproduced_value": 14.6316710876,
+      "relative_difference": 2.2479e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "adult_longevity: 20 C (F)",
+      "source": "Results text / workbook",
+      "published_value": 79.84,
+      "reproduced_value": 79.839822042,
+      "relative_difference": 2.2289e-06,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "adult_longevity: 25 C (KW)",
+      "source": "Results text / workbook",
+      "published_value": 46.34,
+      "reproduced_value": 46.3410435527,
+      "relative_difference": 2.25195e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "spodoptera_eggs_per_female: 20 C (F)",
+      "source": "Results text / workbook",
+      "published_value": 13.59,
+      "reproduced_value": 8.8123695128,
+      "relative_difference": 0.3515548556,
+      "status": "MISMATCH",
+      "note": ""
+    },
+    {
+      "result_id": "spodoptera_eggs_per_female: 25 C (F)",
+      "source": "Results text / workbook",
+      "published_value": 61.86,
+      "reproduced_value": 61.8629797752,
+      "relative_difference": 4.81697e-05,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "aphid_offspring: 25 C (F)",
+      "source": "Results text / workbook",
+      "published_value": 3.447,
+      "reproduced_value": 3.4474009662,
+      "relative_difference": 0.0001163232,
+      "status": "MATCH",
+      "note": ""
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 20 C overall",
+      "source": "Results text / workbook",
+      "published_value": 16.8,
+      "reproduced_value": 8.5521747329,
+      "relative_difference": 0.4909419802,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 20 C Control vs T22",
+      "source": "Results text / workbook",
+      "published_value": 3.098,
+      "reproduced_value": 4.0776926095,
+      "relative_difference": 0.3162338959,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 20 C Control vs P1",
+      "source": "Results text / workbook",
+      "published_value": 13.58,
+      "reproduced_value": 8.9587146155,
+      "relative_difference": 0.3403008383,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 20 C T22 vs P1",
+      "source": "Results text / workbook",
+      "published_value": 5.676,
+      "reproduced_value": 1.1651696864,
+      "relative_difference": 0.7947199284,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 25 C overall",
+      "source": "Results text / workbook",
+      "published_value": 31.55,
+      "reproduced_value": 53.2040017506,
+      "relative_difference": 0.6863391997,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 25 C Control vs T22",
+      "source": "Results text / workbook",
+      "published_value": 23.12,
+      "reproduced_value": 41.4306303781,
+      "relative_difference": 0.7919822828,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 25 C Control vs P1",
+      "source": "Results text / workbook",
+      "published_value": 5.335,
+      "reproduced_value": 7.7426186319,
+      "relative_difference": 0.4512874662,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Spodoptera littoralis 25 C T22 vs P1",
+      "source": "Results text / workbook",
+      "published_value": 11.9,
+      "reproduced_value": 20.3763129014,
+      "relative_difference": 0.7122952018,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 20 C overall",
+      "source": "Results text / workbook",
+      "published_value": 6.74,
+      "reproduced_value": 5.782268072,
+      "relative_difference": 0.1420967252,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 20 C Control vs T22",
+      "source": "Results text / workbook",
+      "published_value": 0.1031,
+      "reproduced_value": 0.0857594956,
+      "relative_difference": 0.1681911191,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 20 C Control vs P1",
+      "source": "Results text / workbook",
+      "published_value": 4.898,
+      "reproduced_value": 4.897506266,
+      "relative_difference": 0.0001008032,
+      "status": "MATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 20 C T22 vs P1",
+      "source": "Results text / workbook",
+      "published_value": 3.666,
+      "reproduced_value": 3.6084074418,
+      "relative_difference": 0.0157099177,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 25 C overall",
+      "source": "Results text / workbook",
+      "published_value": 15.68,
+      "reproduced_value": 16.1639865514,
+      "relative_difference": 0.0308664893,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 25 C Control vs T22",
+      "source": "Results text / workbook",
+      "published_value": 11.45,
+      "reproduced_value": 12.1187114627,
+      "relative_difference": 0.0584027478,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 25 C Control vs P1",
+      "source": "Results text / workbook",
+      "published_value": 0.1273,
+      "reproduced_value": 0.1863716092,
+      "relative_difference": 0.4640346362,
+      "status": "MISMATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "log-rank: Aphid 25 C T22 vs P1",
+      "source": "Results text / workbook",
+      "published_value": 11.92,
+      "reproduced_value": 11.9034678685,
+      "relative_difference": 0.0013869238,
+      "status": "MATCH",
+      "note": "Uses the observed alive series (V), which is internally coherent for all groups."
+    },
+    {
+      "result_id": "transcriptome table count: Common up-regulated in P1 and T22",
+      "source": "Supplementary Table 3",
+      "published_value": 41.0,
+      "reproduced_value": 41.0,
+      "relative_difference": 0.0,
+      "status": "MATCH",
+      "note": "Counted data rows after excluding title, blank line, and column headings."
+    },
+    {
+      "result_id": "transcriptome table count: Common down-regulated in P1 and T22",
+      "source": "Supplementary Table 3",
+      "published_value": 35.0,
+      "reproduced_value": 35.0,
+      "relative_difference": 0.0,
+      "status": "MATCH",
+      "note": "Counted data rows after excluding title, blank line, and column headings."
+    },
+    {
+      "result_id": "transcriptome table count: Down in P1 and up in T22",
+      "source": "Supplementary Table 3",
+      "published_value": 73.0,
+      "reproduced_value": 73.0,
+      "relative_difference": 0.0,
+      "status": "MATCH",
+      "note": "Counted data rows after excluding title, blank line, and column headings."
+    },
+    {
+      "result_id": "transcriptome table count: Up in P1 and down in T22",
+      "source": "Supplementary Table 3",
+      "published_value": 48.0,
+      "reproduced_value": 48.0,
+      "relative_difference": 0.0,
+      "status": "MATCH",
+      "note": "Counted data rows after excluding title, blank line, and column headings."
+    }
+  ],
+  "group_summaries": [
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "24 h, 20 C",
+      "group": "T22",
+      "n": 4,
+      "mean": 21.25,
+      "sd": 1.2583057392,
+      "se": 0.6291528696,
+      "min": 20.0,
+      "max": 23.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "48 h, 20 C",
+      "group": "T22",
+      "n": 4,
+      "mean": 41.5,
+      "sd": 1.7320508076,
+      "se": 0.8660254038,
+      "min": 40.0,
+      "max": 44.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "72 h, 20 C",
+      "group": "T22",
+      "n": 4,
+      "mean": 64.0,
+      "sd": 2.5819888975,
+      "se": 1.2909944487,
+      "min": 61.0,
+      "max": 67.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "24 h, 25 C",
+      "group": "T22",
+      "n": 4,
+      "mean": 42.75,
+      "sd": 1.7078251277,
+      "se": 0.8539125638,
+      "min": 41.0,
+      "max": 45.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "48 h, 25 C",
+      "group": "T22",
+      "n": 4,
+      "mean": 75.0,
+      "sd": 2.4494897428,
+      "se": 1.2247448714,
+      "min": 72.0,
+      "max": 78.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "72 h, 25 C",
+      "group": "T22",
+      "n": 4,
+      "mean": 90.0,
+      "sd": 0.0,
+      "se": 0.0,
+      "min": 90.0,
+      "max": 90.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "24 h, 20 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 22.5,
+      "sd": 1.9148542155,
+      "se": 0.9574271078,
+      "min": 21.0,
+      "max": 25.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "48 h, 20 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 47.75,
+      "sd": 2.0615528128,
+      "se": 1.0307764064,
+      "min": 46.0,
+      "max": 50.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "72 h, 20 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 90.0,
+      "sd": 0.0,
+      "se": 0.0,
+      "min": 90.0,
+      "max": 90.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "24 h, 25 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 27.0,
+      "sd": 2.1602468995,
+      "se": 1.0801234497,
+      "min": 25.0,
+      "max": 30.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "48 h, 25 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 49.75,
+      "sd": 2.9860788112,
+      "se": 1.4930394056,
+      "min": 46.0,
+      "max": 53.0
+    },
+    {
+      "analysis": "radial_growth",
+      "endpoint": "radial_growth_mm",
+      "condition": "72 h, 25 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 74.0,
+      "sd": 3.6514837167,
+      "se": 1.8257418584,
+      "min": 70.0,
+      "max": 78.0
+    },
+    {
+      "analysis": "soil_cfu",
+      "endpoint": "log10_cfu",
+      "condition": "20 C",
+      "group": "T22",
+      "n": 3,
+      "mean": 5.2066666667,
+      "sd": 0.1789785834,
+      "se": 0.1033333333,
+      "min": 5.0,
+      "max": 5.31
+    },
+    {
+      "analysis": "soil_cfu",
+      "endpoint": "log10_cfu",
+      "condition": "20 C",
+      "group": "P1",
+      "n": 3,
+      "mean": 6.21,
+      "sd": 0.0173205081,
+      "se": 0.01,
+      "min": 6.2,
+      "max": 6.23
+    },
+    {
+      "analysis": "soil_cfu",
+      "endpoint": "log10_cfu",
+      "condition": "25 C",
+      "group": "T22",
+      "n": 3,
+      "mean": 6.2533333333,
+      "sd": 0.0404145188,
+      "se": 0.0233333333,
+      "min": 6.23,
+      "max": 6.3
+    },
+    {
+      "analysis": "soil_cfu",
+      "endpoint": "log10_cfu",
+      "condition": "25 C",
+      "group": "P1",
+      "n": 3,
+      "mean": 5.3566666667,
+      "sd": 0.0981495458,
+      "se": 0.0566666667,
+      "min": 5.3,
+      "max": 5.47
+    },
+    {
+      "analysis": "adult_longevity",
+      "endpoint": "days",
+      "condition": "20 C",
+      "group": "Control",
+      "n": 31,
+      "mean": 12.4193548387,
+      "sd": 0.7199163631,
+      "se": 0.1293007958,
+      "min": 11.0,
+      "max": 14.0
+    },
+    {
+      "analysis": "adult_longevity",
+      "endpoint": "days",
+      "condition": "20 C",
+      "group": "T22",
+      "n": 26,
+      "mean": 10.8076923077,
+      "sd": 0.8494342008,
+      "se": 0.1665877525,
+      "min": 9.0,
+      "max": 12.0
+    },
+    {
+      "analysis": "adult_longevity",
+      "endpoint": "days",
+      "condition": "20 C",
+      "group": "P1",
+      "n": 11,
+      "mean": 8.7272727273,
+      "sd": 1.1908743923,
+      "se": 0.3590621392,
+      "min": 7.0,
+      "max": 11.0
+    },
+    {
+      "analysis": "adult_longevity",
+      "endpoint": "days",
+      "condition": "25 C",
+      "group": "Control",
+      "n": 31,
+      "mean": 12.0967741935,
+      "sd": 0.9075549096,
+      "se": 0.1630016736,
+      "min": 10.0,
+      "max": 14.0
+    },
+    {
+      "analysis": "adult_longevity",
+      "endpoint": "days",
+      "condition": "25 C",
+      "group": "T22",
+      "n": 8,
+      "mean": 6.5,
+      "sd": 1.4142135624,
+      "se": 0.5,
+      "min": 5.0,
+      "max": 8.0
+    },
+    {
+      "analysis": "adult_longevity",
+      "endpoint": "days",
+      "condition": "25 C",
+      "group": "P1",
+      "n": 23,
+      "mean": 7.6086956522,
+      "sd": 1.671665757,
+      "se": 0.3485664058,
+      "min": 5.0,
+      "max": 11.0
+    },
+    {
+      "analysis": "spodoptera_eggs_per_female",
+      "endpoint": "eggs_per_female",
+      "condition": "20 C",
+      "group": "Control",
+      "n": 14,
+      "mean": 1267.6428571429,
+      "sd": 331.5348008518,
+      "se": 88.6064026128,
+      "min": 817.0,
+      "max": 1924.0
+    },
+    {
+      "analysis": "spodoptera_eggs_per_female",
+      "endpoint": "eggs_per_female",
+      "condition": "20 C",
+      "group": "T22",
+      "n": 6,
+      "mean": 1010.3333333333,
+      "sd": 261.0476329459,
+      "se": 106.5722498798,
+      "min": 686.0,
+      "max": 1449.0
+    },
+    {
+      "analysis": "spodoptera_eggs_per_female",
+      "endpoint": "eggs_per_female",
+      "condition": "20 C",
+      "group": "P1",
+      "n": 4,
+      "mean": 583.25,
+      "sd": 93.1463901609,
+      "se": 46.5731950804,
+      "min": 483.0,
+      "max": 666.0
+    },
+    {
+      "analysis": "spodoptera_eggs_per_female",
+      "endpoint": "eggs_per_female",
+      "condition": "25 C",
+      "group": "Control",
+      "n": 14,
+      "mean": 1245.0714285714,
+      "sd": 165.665773024,
+      "se": 44.2760402408,
+      "min": 964.0,
+      "max": 1564.0
+    },
+    {
+      "analysis": "spodoptera_eggs_per_female",
+      "endpoint": "eggs_per_female",
+      "condition": "25 C",
+      "group": "T22",
+      "n": 5,
+      "mean": 490.4,
+      "sd": 112.0905883649,
+      "se": 50.1284350444,
+      "min": 386.0,
+      "max": 654.0
+    },
+    {
+      "analysis": "spodoptera_eggs_per_female",
+      "endpoint": "eggs_per_female",
+      "condition": "25 C",
+      "group": "P1",
+      "n": 10,
+      "mean": 784.6,
+      "sd": 119.3996091563,
+      "se": 37.7574716668,
+      "min": 559.0,
+      "max": 899.0
+    },
+    {
+      "analysis": "aphid_offspring",
+      "endpoint": "nymphs_per_adult",
+      "condition": "25 C",
+      "group": "Control",
+      "n": 10,
+      "mean": 110.8,
+      "sd": 76.2143176983,
+      "se": 24.1010834242,
+      "min": 43.0,
+      "max": 298.0
+    },
+    {
+      "analysis": "aphid_offspring",
+      "endpoint": "nymphs_per_adult",
+      "condition": "25 C",
+      "group": "T22",
+      "n": 11,
+      "mean": 56.0909090909,
+      "sd": 34.5758717763,
+      "se": 10.4250175892,
+      "min": 14.0,
+      "max": 145.0
+    },
+    {
+      "analysis": "aphid_offspring",
+      "endpoint": "nymphs_per_adult",
+      "condition": "25 C",
+      "group": "P1",
+      "n": 11,
+      "mean": 106.3636363636,
+      "sd": 44.1843246577,
+      "se": 13.3220751368,
+      "min": 47.0,
+      "max": 171.0
+    }
+  ],
+  "radial_growth_tests": [
+    {
+      "comparison": "20 C, 24 h",
+      "source_result_column": 0,
+      "reported_statistic": 1.19,
+      "test": "one_way_anova",
+      "groups": "T22|P1",
+      "k": 2,
+      "n_total": 8,
+      "df_between": 1,
+      "df_within": 6,
+      "statistic": 1.1904761905,
+      "p_value": 0.3170990341,
+      "effect_size": 0.1655629139,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "25 C, 24 h",
+      "source_result_column": 0,
+      "reported_statistic": 130.85,
+      "test": "one_way_anova",
+      "groups": "T22|P1",
+      "k": 2,
+      "n_total": 8,
+      "df_between": 1,
+      "df_within": 6,
+      "statistic": 130.8461538462,
+      "p_value": 2.67842e-05,
+      "effect_size": 0.9561551433,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "all four strain-temperature groups, 24 h",
+      "source_result_column": 0,
+      "reported_statistic": 122.1,
+      "test": "one_way_anova",
+      "groups": "T22-20|T22-25|P1-20|P1-25",
+      "k": 4,
+      "n_total": 16,
+      "df_between": 3,
+      "df_within": 12,
+      "statistic": 122.1038961039,
+      "p_value": 2.9e-09,
+      "effect_size": 0.9682801236,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "20 C, 48 h",
+      "source_result_column": 0,
+      "reported_statistic": 21.55,
+      "test": "one_way_anova",
+      "groups": "T22|P1",
+      "k": 2,
+      "n_total": 8,
+      "df_between": 1,
+      "df_within": 6,
+      "statistic": 21.5517241379,
+      "p_value": 0.0035316764,
+      "effect_size": 0.7822277847,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "25 C, 48 h",
+      "source_result_column": 0,
+      "reported_statistic": 170.97,
+      "test": "one_way_anova",
+      "groups": "T22|P1",
+      "k": 2,
+      "n_total": 8,
+      "df_between": 1,
+      "df_within": 6,
+      "statistic": 170.9664804469,
+      "p_value": 1.23376e-05,
+      "effect_size": 0.9660952742,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "all four strain-temperature groups, 48 h",
+      "source_result_column": 0,
+      "reported_statistic": 157.2,
+      "test": "one_way_anova",
+      "groups": "T22-20|T22-25|P1-20|P1-25",
+      "k": 4,
+      "n_total": 16,
+      "df_between": 3,
+      "df_within": 12,
+      "statistic": 157.2030075188,
+      "p_value": 7e-10,
+      "effect_size": 0.9751865672,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "20 C, 72 h",
+      "source_result_column": 0,
+      "reported_statistic": 405.6,
+      "test": "one_way_anova",
+      "groups": "T22|P1",
+      "k": 2,
+      "n_total": 8,
+      "df_between": 1,
+      "df_within": 6,
+      "statistic": 405.6,
+      "p_value": 9.733e-07,
+      "effect_size": 0.9854227405,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "25 C, 72 h",
+      "source_result_column": 0,
+      "reported_statistic": 76.8,
+      "test": "one_way_anova",
+      "groups": "T22|P1",
+      "k": 2,
+      "n_total": 8,
+      "df_between": 1,
+      "df_within": 6,
+      "statistic": 76.8,
+      "p_value": 0.0001222876,
+      "effect_size": 0.9275362319,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "comparison": "all four strain-temperature groups, 72 h",
+      "source_result_column": 0,
+      "reported_statistic": 130.93,
+      "test": "one_way_anova",
+      "groups": "T22-20|T22-25|P1-20|P1-25",
+      "k": 4,
+      "n_total": 16,
+      "df_between": 3,
+      "df_within": 12,
+      "statistic": 130.9333333333,
+      "p_value": 2e-09,
+      "effect_size": 0.9703557312,
+      "effect_size_name": "eta_squared"
+    }
+  ],
+  "soil_cfu_tests": [
+    {
+      "comparison": "P1 vs T22 at 20 C",
+      "reported_statistic": 9.88,
+      "test": "student_t",
+      "n_treatment": 3,
+      "n_control": 3,
+      "df": 4,
+      "statistic": 9.664527551,
+      "p_value": 0.0006412829,
+      "mean_difference": 1.0033333333,
+      "mean_difference_ci95_low": 0.89,
+      "mean_difference_ci95_high": 1.21,
+      "relative_percent_vs_control": 19.2701664533,
+      "effect_size": 6.3128429613,
+      "effect_size_name": "Hedges_g",
+      "effect_size_ci95_low": 6.2791220933,
+      "effect_size_ci95_high": 79.0368690338
+    },
+    {
+      "comparison": "T22 vs P1 at 25 C",
+      "reported_statistic": 14.632,
+      "test": "student_t",
+      "n_treatment": 3,
+      "n_control": 3,
+      "df": 4,
+      "statistic": 14.6316710876,
+      "p_value": 0.000126932,
+      "mean_difference": 0.8966666667,
+      "mean_difference_ci95_low": 0.8060833333,
+      "mean_difference_ci95_high": 0.9766666667,
+      "relative_percent_vs_control": 16.7392657125,
+      "effect_size": 9.557367533,
+      "effect_size_name": "Hedges_g",
+      "effect_size_ci95_low": 8.9533703284,
+      "effect_size_ci95_high": 27.3409712242
+    }
+  ],
+  "grouped_outcome_tests": [
+    {
+      "endpoint": "adult_longevity",
+      "condition": "20 C",
+      "test": "one_way_anova",
+      "groups": "Control|T22|P1",
+      "k": 3,
+      "n_total": 68,
+      "df_between": 2,
+      "df_within": 65,
+      "statistic": 79.839822042,
+      "p_value": 3.117905554e-18,
+      "effect_size": 0.7106992035,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "endpoint": "adult_longevity",
+      "condition": "25 C",
+      "test": "one_way_anova",
+      "groups": "Control|T22|P1",
+      "k": 3,
+      "n_total": 62,
+      "df_between": 2,
+      "df_within": 59,
+      "statistic": 106.1734048212,
+      "p_value": 2.825889081e-20,
+      "effect_size": 0.7825660818,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "20 C",
+      "test": "one_way_anova",
+      "groups": "Control|T22|P1",
+      "k": 3,
+      "n_total": 24,
+      "df_between": 2,
+      "df_within": 21,
+      "statistic": 8.8123695128,
+      "p_value": 0.0016642334,
+      "effect_size": 0.4563070061,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "25 C",
+      "test": "one_way_anova",
+      "groups": "Control|T22|P1",
+      "k": 3,
+      "n_total": 29,
+      "df_between": 2,
+      "df_within": 26,
+      "statistic": 61.8629797752,
+      "p_value": 1e-10,
+      "effect_size": 0.8263494181,
+      "effect_size_name": "eta_squared"
+    },
+    {
+      "endpoint": "aphid_offspring",
+      "condition": "25 C",
+      "test": "one_way_anova",
+      "groups": "Control|T22|P1",
+      "k": 3,
+      "n_total": 32,
+      "df_between": 2,
+      "df_within": 29,
+      "statistic": 3.4474009662,
+      "p_value": 0.0453746545,
+      "effect_size": 0.1920835765,
+      "effect_size_name": "eta_squared"
+    }
+  ],
+  "grouped_outcome_posthoc": [
+    {
+      "endpoint": "adult_longevity",
+      "condition": "20 C",
+      "group1": "Control",
+      "group2": "P1",
+      "mean_difference": -3.6921,
+      "p_adj": 0.0,
+      "ci95_low": -4.4137,
+      "ci95_high": -2.9705,
+      "reject": true
+    },
+    {
+      "endpoint": "adult_longevity",
+      "condition": "20 C",
+      "group1": "Control",
+      "group2": "T22",
+      "mean_difference": -1.6117,
+      "p_adj": 0.0,
+      "ci95_low": -2.1585,
+      "ci95_high": -1.0649,
+      "reject": true
+    },
+    {
+      "endpoint": "adult_longevity",
+      "condition": "20 C",
+      "group1": "P1",
+      "group2": "T22",
+      "mean_difference": 2.0804,
+      "p_adj": 0.0,
+      "ci95_low": 1.3408,
+      "ci95_high": 2.82,
+      "reject": true
+    },
+    {
+      "endpoint": "adult_longevity",
+      "condition": "25 C",
+      "group1": "Control",
+      "group2": "P1",
+      "mean_difference": -4.4881,
+      "p_adj": 0.0,
+      "ci95_low": -5.3503,
+      "ci95_high": -3.6259,
+      "reject": true
+    },
+    {
+      "endpoint": "adult_longevity",
+      "condition": "25 C",
+      "group1": "Control",
+      "group2": "T22",
+      "mean_difference": -5.5968,
+      "p_adj": 0.0,
+      "ci95_low": -6.8392,
+      "ci95_high": -4.3544,
+      "reject": true
+    },
+    {
+      "endpoint": "adult_longevity",
+      "condition": "25 C",
+      "group1": "P1",
+      "group2": "T22",
+      "mean_difference": -1.1087,
+      "p_adj": 0.1043,
+      "ci95_low": -2.3947,
+      "ci95_high": 0.1773,
+      "reject": false
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "20 C",
+      "group1": "Control",
+      "group2": "P1",
+      "mean_difference": -684.3929,
+      "p_adj": 0.0013,
+      "ci95_low": -1102.2647,
+      "ci95_high": -266.521,
+      "reject": true
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "20 C",
+      "group1": "Control",
+      "group2": "T22",
+      "mean_difference": -257.3095,
+      "p_adj": 0.1928,
+      "ci95_low": -616.9564,
+      "ci95_high": 102.3373,
+      "reject": false
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "20 C",
+      "group1": "P1",
+      "group2": "T22",
+      "mean_difference": 427.0833,
+      "p_adj": 0.0837,
+      "ci95_low": -48.6847,
+      "ci95_high": 902.8514,
+      "reject": false
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "25 C",
+      "group1": "Control",
+      "group2": "P1",
+      "mean_difference": -460.4714,
+      "p_adj": 0.0,
+      "ci95_low": -608.1039,
+      "ci95_high": -312.839,
+      "reject": true
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "25 C",
+      "group1": "Control",
+      "group2": "T22",
+      "mean_difference": -754.6714,
+      "p_adj": 0.0,
+      "ci95_low": -940.4382,
+      "ci95_high": -568.9046,
+      "reject": true
+    },
+    {
+      "endpoint": "spodoptera_eggs_per_female",
+      "condition": "25 C",
+      "group1": "P1",
+      "group2": "T22",
+      "mean_difference": -294.2,
+      "p_adj": 0.0025,
+      "ci95_low": -489.4994,
+      "ci95_high": -98.9006,
+      "reject": true
+    },
+    {
+      "endpoint": "aphid_offspring",
+      "condition": "25 C",
+      "group1": "Control",
+      "group2": "P1",
+      "mean_difference": -4.4364,
+      "p_adj": 0.9805,
+      "ci95_low": -62.4266,
+      "ci95_high": 53.5539,
+      "reject": false
+    },
+    {
+      "endpoint": "aphid_offspring",
+      "condition": "25 C",
+      "group1": "Control",
+      "group2": "T22",
+      "mean_difference": -54.7091,
+      "p_adj": 0.0674,
+      "ci95_low": -112.6993,
+      "ci95_high": 3.2811,
+      "reject": false
+    },
+    {
+      "endpoint": "aphid_offspring",
+      "condition": "25 C",
+      "group1": "P1",
+      "group2": "T22",
+      "mean_difference": -50.2727,
+      "p_adj": 0.0892,
+      "ci95_low": -106.8654,
+      "ci95_high": 6.3199,
+      "reject": false
+    }
+  ],
+  "survival_tests": [
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "overall",
+      "chi_square": 8.5521747329,
+      "p_value": 0.0138969294
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "overall",
+      "chi_square": 8.5521747329,
+      "p_value": 0.0138969294
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs T22",
+      "chi_square": 4.0776926095,
+      "p_value": 0.0434529585
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs P1",
+      "chi_square": 8.9587146155,
+      "p_value": 0.0027614912
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "T22 vs P1",
+      "chi_square": 1.1651696864,
+      "p_value": 0.2803959674
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs T22",
+      "chi_square": 4.0776926095,
+      "p_value": 0.0434529585
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs P1",
+      "chi_square": 8.9587146155,
+      "p_value": 0.0027614912
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "T22 vs P1",
+      "chi_square": 1.1651696864,
+      "p_value": 0.2803959674
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "overall",
+      "chi_square": 53.2040017506,
+      "p_value": 0.0
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "overall",
+      "chi_square": 53.2040017506,
+      "p_value": 0.0
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs T22",
+      "chi_square": 41.4306303781,
+      "p_value": 1e-10
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs P1",
+      "chi_square": 7.7426186319,
+      "p_value": 0.0053932535
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "T22 vs P1",
+      "chi_square": 20.3763129014,
+      "p_value": 6.3612e-06
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs T22",
+      "chi_square": 41.4306303781,
+      "p_value": 1e-10
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs P1",
+      "chi_square": 7.7426186319,
+      "p_value": 0.0053932535
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "T22 vs P1",
+      "chi_square": 20.3763129014,
+      "p_value": 6.3612e-06
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "overall",
+      "chi_square": 5.782268072,
+      "p_value": 0.0555132229
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "overall",
+      "chi_square": 5.782268072,
+      "p_value": 0.0555132229
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs T22",
+      "chi_square": 0.0857594956,
+      "p_value": 0.7696389315
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs P1",
+      "chi_square": 4.897506266,
+      "p_value": 0.0268955076
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "recorded_deaths_M",
+      "comparison": "T22 vs P1",
+      "chi_square": 3.6084074418,
+      "p_value": 0.057488146
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs T22",
+      "chi_square": 0.0857594956,
+      "p_value": 0.7696389315
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs P1",
+      "chi_square": 4.897506266,
+      "p_value": 0.0268955076
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "T22 vs P1",
+      "chi_square": 3.6084074418,
+      "p_value": 0.057488146
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "overall",
+      "chi_square": 15.1031867345,
+      "p_value": 0.0005252725
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "overall",
+      "chi_square": 16.1639865514,
+      "p_value": 0.0003090544
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs T22",
+      "chi_square": 11.3431101659,
+      "p_value": 0.0007572839
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "Control vs P1",
+      "chi_square": 0.9389679788,
+      "p_value": 0.3325433925
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "recorded_deaths_M",
+      "comparison": "T22 vs P1",
+      "chi_square": 10.3643356303,
+      "p_value": 0.0012847312
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs T22",
+      "chi_square": 12.1187114627,
+      "p_value": 0.0004991838
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "Control vs P1",
+      "chi_square": 0.1863716092,
+      "p_value": 0.6659538106
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "method": "sensitivity_alive_drop_V",
+      "comparison": "T22 vs P1",
+      "chi_square": 11.9034678685,
+      "p_value": 0.0005602953
+    }
+  ],
+  "survival_quality": [
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "group": "Control",
+      "rows": 32,
+      "recorded_deaths": 1,
+      "alive_based_deaths": 1,
+      "mismatched_days": 0,
+      "initial_n": 32,
+      "final_alive": 31
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "group": "T22",
+      "rows": 32,
+      "recorded_deaths": 6,
+      "alive_based_deaths": 6,
+      "mismatched_days": 0,
+      "initial_n": 32,
+      "final_alive": 26
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "group": "P1",
+      "rows": 32,
+      "recorded_deaths": 10,
+      "alive_based_deaths": 10,
+      "mismatched_days": 0,
+      "initial_n": 32,
+      "final_alive": 22
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "group": "Control",
+      "rows": 30,
+      "recorded_deaths": 0,
+      "alive_based_deaths": 0,
+      "mismatched_days": 0,
+      "initial_n": 32,
+      "final_alive": 32
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "group": "T22",
+      "rows": 30,
+      "recorded_deaths": 25,
+      "alive_based_deaths": 25,
+      "mismatched_days": 0,
+      "initial_n": 32,
+      "final_alive": 7
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "group": "P1",
+      "rows": 30,
+      "recorded_deaths": 7,
+      "alive_based_deaths": 7,
+      "mismatched_days": 0,
+      "initial_n": 32,
+      "final_alive": 25
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "group": "Control",
+      "rows": 27,
+      "recorded_deaths": 48,
+      "alive_based_deaths": 48,
+      "mismatched_days": 0,
+      "initial_n": 50,
+      "final_alive": 2
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "group": "T22",
+      "rows": 27,
+      "recorded_deaths": 48,
+      "alive_based_deaths": 48,
+      "mismatched_days": 0,
+      "initial_n": 50,
+      "final_alive": 2
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "group": "P1",
+      "rows": 27,
+      "recorded_deaths": 50,
+      "alive_based_deaths": 50,
+      "mismatched_days": 0,
+      "initial_n": 50,
+      "final_alive": 0
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "group": "Control",
+      "rows": 37,
+      "recorded_deaths": 53,
+      "alive_based_deaths": 55,
+      "mismatched_days": 1,
+      "initial_n": 55,
+      "final_alive": 0
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "group": "T22",
+      "rows": 37,
+      "recorded_deaths": 56,
+      "alive_based_deaths": 55,
+      "mismatched_days": 1,
+      "initial_n": 55,
+      "final_alive": 0
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "group": "P1",
+      "rows": 37,
+      "recorded_deaths": 55,
+      "alive_based_deaths": 55,
+      "mismatched_days": 0,
+      "initial_n": 55,
+      "final_alive": 0
+    }
+  ],
+  "survival_endpoint_summary": [
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "group": "Control",
+      "initial_n": 32,
+      "last_day": 32,
+      "events": 1,
+      "event_proportion": 0.03125,
+      "event_percent": 3.125,
+      "wilson95_low_percent": 0.5537860164,
+      "wilson95_high_percent": 15.74426382
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "group": "T22",
+      "initial_n": 32,
+      "last_day": 32,
+      "events": 6,
+      "event_proportion": 0.1875,
+      "event_percent": 18.75,
+      "wilson95_low_percent": 8.8895446896,
+      "wilson95_high_percent": 35.3091552014
+    },
+    {
+      "experiment": "Spodoptera littoralis 20 C",
+      "group": "P1",
+      "initial_n": 32,
+      "last_day": 32,
+      "events": 10,
+      "event_proportion": 0.3125,
+      "event_percent": 31.25,
+      "wilson95_low_percent": 17.9525416336,
+      "wilson95_high_percent": 48.566678301
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "group": "Control",
+      "initial_n": 32,
+      "last_day": 30,
+      "events": 0,
+      "event_proportion": 0.0,
+      "event_percent": 0.0,
+      "wilson95_low_percent": 0.0,
+      "wilson95_high_percent": 10.7179198255
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "group": "T22",
+      "initial_n": 32,
+      "last_day": 30,
+      "events": 25,
+      "event_proportion": 0.78125,
+      "event_percent": 78.125,
+      "wilson95_low_percent": 61.2450063508,
+      "wilson95_high_percent": 88.9761637474
+    },
+    {
+      "experiment": "Spodoptera littoralis 25 C",
+      "group": "P1",
+      "initial_n": 32,
+      "last_day": 30,
+      "events": 7,
+      "event_proportion": 0.21875,
+      "event_percent": 21.875,
+      "wilson95_low_percent": 11.0238362526,
+      "wilson95_high_percent": 38.7549936492
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "group": "Control",
+      "initial_n": 50,
+      "last_day": 27,
+      "events": 48,
+      "event_proportion": 0.96,
+      "event_percent": 96.0,
+      "wilson95_low_percent": 86.5399093125,
+      "wilson95_high_percent": 98.8961115672
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "group": "T22",
+      "initial_n": 50,
+      "last_day": 27,
+      "events": 48,
+      "event_proportion": 0.96,
+      "event_percent": 96.0,
+      "wilson95_low_percent": 86.5399093125,
+      "wilson95_high_percent": 98.8961115672
+    },
+    {
+      "experiment": "Aphid 20 C",
+      "group": "P1",
+      "initial_n": 50,
+      "last_day": 27,
+      "events": 50,
+      "event_proportion": 1.0,
+      "event_percent": 100.0,
+      "wilson95_low_percent": 92.8652400867,
+      "wilson95_high_percent": 100.0
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "group": "Control",
+      "initial_n": 55,
+      "last_day": 36,
+      "events": 55,
+      "event_proportion": 1.0,
+      "event_percent": 100.0,
+      "wilson95_low_percent": 93.4715098883,
+      "wilson95_high_percent": 100.0
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "group": "T22",
+      "initial_n": 55,
+      "last_day": 36,
+      "events": 55,
+      "event_proportion": 1.0,
+      "event_percent": 100.0,
+      "wilson95_low_percent": 93.4715098883,
+      "wilson95_high_percent": 100.0
+    },
+    {
+      "experiment": "Aphid 25 C",
+      "group": "P1",
+      "initial_n": 55,
+      "last_day": 36,
+      "events": 55,
+      "event_proportion": 1.0,
+      "event_percent": 100.0,
+      "wilson95_low_percent": 93.4715098883,
+      "wilson95_high_percent": 100.0
+    }
+  ],
+  "transcriptome_counts": [
+    {
+      "category": "Common up-regulated in P1 and T22",
+      "rows_counted": 41,
+      "paper_reported": 41,
+      "matches": true
+    },
+    {
+      "category": "Common down-regulated in P1 and T22",
+      "rows_counted": 35,
+      "paper_reported": 35,
+      "matches": true
+    },
+    {
+      "category": "Down in P1 and up in T22",
+      "rows_counted": 73,
+      "paper_reported": 73,
+      "matches": true
+    },
+    {
+      "category": "Up in P1 and down in T22",
+      "rows_counted": 48,
+      "paper_reported": 48,
+      "matches": true
+    }
+  ]
+}

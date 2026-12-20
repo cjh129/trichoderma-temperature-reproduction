@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="木霉菌温度效应论文的可复现数据分析项目：核心结论、图表、逐项复现对照、数据质量与方法。"
+    />
+    <meta name="theme-color" content="#123c32" />
+    <title>木霉温度效应 · 论文结果复现</title>
+    <link rel="icon" href="site/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+
+    <header class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <nav class="nav shell" aria-label="主导航">
+        <a class="brand" href="#top" aria-label="返回页面顶部">
+          <span class="brand-mark">TR</span>
+          <span>论文复现</span>
+        </a>
+        <div class="nav-links">
+          <a href="#findings">核心结论</a>
+          <a href="#figures">图表</a>
+          <a href="#comparison">逐项对照</a>
+          <a href="#quality">数据质量</a>
+          <a href="#methods">方法</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色主题">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">主题</span>
+        </button>
+      </nav>
+
+      <div class="hero-content shell">
+        <div class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          资源利用与植物保护 · 生物防治 · 开放复现
+        </div>
+        <h1>温度如何改变<br /><em>木霉菌</em>的生防表现？</h1>
+        <p class="hero-lead">
+          对 Di Lelio 等（2021）公开实验数据的独立重算。核心结论得到支持，
+          同时逐项记录论文、作者工作簿与公开原始值之间能够复现和无法复现的部分。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#findings">查看核心结论</a>
+          <a class="button secondary" href="README_reproduction.md">阅读完整报告</a>
+          <a
+            class="button ghost"
+            href="https://github.com/cjh129/trichoderma-temperature-reproduction"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub 源码 ↗
+          </a>
+        </div>
+
+        <div class="hero-stats" aria-label="项目摘要">
+          <article>
+            <strong id="hero-matched">20</strong>
+            <span>项统计量一致</span>
+          </article>
+          <article>
+            <strong id="hero-total">36</strong>
+            <span>项可核对结果</span>
+          </article>
+          <article>
+            <strong>9 / 9</strong>
+            <span>菌丝生长 ANOVA 一致</span>
+          </article>
+          <article>
+            <strong>6 / 6</strong>
+            <span>自动测试通过</span>
+          </article>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section shell" id="findings">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">01 · 核心结论</span>
+            <h2>论文的主要方向被公开数据支持</h2>
+          </div>
+          <p>
+            两种木霉菌对温度的响应不同。20°C 更有利于 P1，25°C 更有利于 T22；
+            这一反转同时出现在菌丝生长、根际定殖和多数抗虫指标中。
+          </p>
+        </div>
+
+        <div class="temperature-grid">
+          <article class="temperature-card cool">
+            <div class="temp-header">
+              <span class="temperature-value">20°C</span>
+              <span class="winner-pill">更侧重 P1</span>
+            </div>
+            <h3><i>Trichoderma atroviride</i> P1</h3>
+            <div class="metric-row">
+              <span>72 h 菌丝生长</span>
+              <strong>90 <small>mm</small></strong>
+            </div>
+            <div class="mini-compare">
+              <span>P1 90</span>
+              <div class="compare-bar"><i style="width: 100%"></i></div>
+              <span>T22 64</span>
+            </div>
+            <p>
+              <strong>F(1,6) = 405.60，P &lt; 0.001。</strong>
+              P1 在根际定殖中也更高；斜纹夜蛾的终末死亡率以 P1 组最高。
+            </p>
+          </article>
+
+          <article class="temperature-card warm">
+            <div class="temp-header">
+              <span class="temperature-value">25°C</span>
+              <span class="winner-pill">更侧重 T22</span>
+            </div>
+            <h3><i>Trichoderma afroharzianum</i> T22</h3>
+            <div class="metric-row">
+              <span>72 h 菌丝生长</span>
+              <strong>90 <small>mm</small></strong>
+            </div>
+            <div class="mini-compare">
+              <span>T22 90</span>
+              <div class="compare-bar warm-bar"><i style="width: 100%"></i></div>
+              <span>P1 74</span>
+            </div>
+            <p>
+              <strong>F(1,6) = 76.80，P &lt; 0.001。</strong>
+              T22 的土壤定殖更高；斜纹夜蛾存活率以及 T22 组成虫寿命和繁殖力下降更明显。
+            </p>
+          </article>
+        </div>
+
+        <aside class="evidence-note">
+          <span class="note-label">证据边界</span>
+          <p>
+            这是受控温度下的两种木霉菌、一个番茄品种和两种害虫。结果支持“温度匹配影响生防表现”，
+            但不能直接外推为所有田间条件下的防效，也不能把相关性表述为普遍因果关系。
+          </p>
+        </aside>
+      </section>
+
+      <section class="section section-tinted" id="dashboard">
+        <div class="shell">
+          <div class="section-heading compact">
+            <div>
+              <span class="section-kicker">02 · 复现可靠性</span>
+              <h2>一致项与不一致项分开呈现</h2>
+            </div>
+            <p>网站不会把公开原始表无法推出的数值标为复现成功。</p>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="donut-card">
+              <div class="donut" id="statusDonut" aria-label="统计量一致比例">
+                <div>
+                  <strong id="donutPercent">56%</strong>
+                  <span>逐项统计量一致</span>
+                </div>
+              </div>
+              <div class="donut-legend">
+                <span><i class="dot match"></i><b id="legendMatch">20</b> 项一致</span>
+                <span><i class="dot mismatch"></i><b id="legendMismatch">16</b> 项不一致</span>
+              </div>
+            </article>
+
+            <article class="breakdown-card">
+              <div class="card-heading">
+                <div>
+                  <span class="card-kicker">按结果类型拆分</span>
+                  <h3>主要偏差集中在存活曲线</h3>
+                </div>
+              </div>
+              <div class="breakdown" id="categoryBreakdown" aria-live="polite">
+                <noscript>启用 JavaScript 后查看分类统计。</noscript>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="figures">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">03 · 复现图表</span>
+            <h2>从原始数值重新生成</h2>
+          </div>
+          <p>柱和误差线基于公开工作簿重算；存活曲线直接使用逐日存活数与死亡数。</p>
+        </div>
+
+        <div class="figure-stack">
+          <figure class="figure-card">
+            <div class="figure-copy">
+              <span class="figure-index">图 1</span>
+              <h3>生长与定殖</h3>
+              <p>
+                20°C 下 P1 的菌丝生长更快，25°C 下 T22 更快；土壤 CFU 的方向与菌丝生长一致。
+              </p>
+              <a href="outputs/figures/figure_radial_growth_and_cfu.png">打开原图 ↗</a>
+            </div>
+            <a class="figure-image" href="outputs/figures/figure_radial_growth_and_cfu.png">
+              <img
+                src="outputs/figures/figure_radial_growth_and_cfu.png"
+                alt="两种木霉菌在20和25摄氏度下24、48、72小时的菌丝生长曲线，以及土壤CFU柱状图和重复值。"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+
+          <figure class="figure-card reverse">
+            <div class="figure-copy">
+              <span class="figure-index">图 2</span>
+              <h3>害虫存活曲线</h3>
+              <p>
+                斜纹夜蛾与蚜虫的存活曲线均出现温度依赖反转，但多数 log-rank
+                具体统计量不能由公开表精确再现。
+              </p>
+              <a href="outputs/figures/figure_insect_survival.png">打开原图 ↗</a>
+            </div>
+            <a class="figure-image" href="outputs/figures/figure_insect_survival.png">
+              <img
+                src="outputs/figures/figure_insect_survival.png"
+                alt="斜纹夜蛾和蚜虫在20或25摄氏度、对照T22和P1处理下的四条逐日存活曲线。"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+
+          <figure class="figure-card">
+            <div class="figure-copy">
+              <span class="figure-index">图 3</span>
+              <h3>寿命与繁殖力</h3>
+              <p>
+                柱为均值，误差线为标准差，点是原始重复值。20°C 时 P1 组斜纹夜蛾寿命和产卵量最低，
+                25°C 时 T22 组最低。
+              </p>
+              <a href="outputs/figures/figure_longevity_and_fertility.png">打开原图 ↗</a>
+            </div>
+            <a class="figure-image" href="outputs/figures/figure_longevity_and_fertility.png">
+              <img
+                src="outputs/figures/figure_longevity_and_fertility.png"
+                alt="斜纹夜蛾成虫寿命、斜纹夜蛾产卵量和蚜虫繁殖力的三组处理均值柱状图及原始重复点。"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="comparison">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">04 · 逐项对照</span>
+              <h2>论文值、重算值与判定</h2>
+            </div>
+            <p>可按状态、结果类型和关键词筛选；相对误差不超过 1% 记为一致。</p>
+          </div>
+
+          <div class="table-toolbar">
+            <label class="search-field">
+              <span>搜索</span>
+              <input id="comparisonSearch" type="search" placeholder="例如：存活、CFU、产卵量" />
+            </label>
+            <label>
+              <span>状态</span>
+              <select id="statusFilter">
+                <option value="ALL">全部状态</option>
+                <option value="MATCH">一致</option>
+                <option value="MISMATCH">不一致</option>
+              </select>
+            </label>
+            <label>
+              <span>类型</span>
+              <select id="categoryFilter">
+                <option value="ALL">全部类型</option>
+              </select>
+            </label>
+            <div class="result-count" id="resultCount" aria-live="polite">正在载入结果…</div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>指标</th>
+                  <th>论文值</th>
+                  <th>重算值</th>
+                  <th>相对差异</th>
+                  <th>状态</th>
+                </tr>
+              </thead>
+              <tbody id="comparisonBody">
+                <tr>
+                  <td colspan="5" class="loading-cell">正在载入逐项结果…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript>
+            交互表需要 JavaScript。可直接下载
+            <a href="outputs/published_vs_reproduced.csv">CSV 对照表</a>。
+          </noscript>
+        </div>
+      </section>
+
+      <section class="section shell" id="quality">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">05 · 数据质量</span>
+            <h2>先暴露问题，再解释结论</h2>
+          </div>
+          <p>公开数据是多块排版工作簿，并含少量内部不一致；以下处理均保留，不静默修数。</p>
+        </div>
+
+        <div class="quality-grid">
+          <article class="quality-card danger">
+            <span class="quality-tag">存活表</span>
+            <h3>死亡数与存活数下降量不一致</h3>
+            <p>
+              25°C 蚜虫存活表中，Control 与 T22 各有一天冲突；T22 的记录死亡总数甚至比初始样本量多 1。
+            </p>
+            <footer>处理：同时报告 M 序列与 V 序列的敏感性分析。</footer>
+          </article>
+          <article class="quality-card warning">
+            <span class="quality-tag">log-rank</span>
+            <h3>多数存活检验值无法精确复现</h3>
+            <p>
+              即使存活表内部一致，*S. littoralis* 数据重算出的总体 χ² 与论文也有明显差距。
+            </p>
+            <footer>判断：方向一致，精确统计量存在未说明的处理差异。</footer>
+          </article>
+          <article class="quality-card neutral">
+            <span class="quality-tag">ANOVA</span>
+            <h3>正文、工作簿与原始值局部不一致</h3>
+            <p>
+              20°C 产卵量重算 F=8.81，而论文报 13.59；25°C 寿命正文报 F=126.1，
+              原始值重算为 106.17，工作簿则采用 Kruskal-Wallis H=46.34。
+            </p>
+            <footer>判断：总体结论可支持，具体检验值需标注冲突。</footer>
+          </article>
+          <article class="quality-card neutral">
+            <span class="quality-tag">qRT-PCR</span>
+            <h3>校准与基因标签信息不足</h3>
+            <p>
+              原始 Ct 表存在，但未完整说明 ΔΔCt 校准、技术重复合并和检验输入；工作表基因块与图注标签也不完全对应。
+            </p>
+            <footer>范围：未把猜测性 qRT-PCR 结果计作成功复现。</footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="methods">
+        <div class="shell method-layout">
+          <div>
+            <span class="section-kicker light">06 · 方法与重现</span>
+            <h2>从问题定义到结论验证</h2>
+            <p class="method-lead">
+              流程依据 <code>data-analysis-skill</code>：先确认行粒度和指标，再画像、质量检查、匹配统计方法、
+              做替代敏感性分析，最后把观察证据、推断、局限和对外建议分开。
+            </p>
+            <ol class="method-steps">
+              <li>
+                <span>01</span>
+                <div>
+                  <h3>定义问题</h3>
+                  <p>温度是否改变两种木霉菌的生长、定殖与诱导抗虫表现。</p>
+                </div>
+              </li>
+              <li>
+                <span>02</span>
+                <div>
+                  <h3>拆分工作簿</h3>
+                  <p>把多图混合排版转成适合分析的整洁长表，不把标题行误当缺失值。</p>
+                </div>
+              </li>
+              <li>
+                <span>03</span>
+                <div>
+                  <h3>质量核查</h3>
+                  <p>核对单位、重复数、存活序列一致性、论文值与作者输出。</p>
+                </div>
+              </li>
+              <li>
+                <span>04</span>
+                <div>
+                  <h3>统计与验证</h3>
+                  <p>ANOVA、Tukey、Kruskal-Wallis、log-rank；并用替代存活序列验证。</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="run-card">
+            <span class="card-kicker">本地重跑</span>
+            <h3>三条命令生成全部结果</h3>
+            <pre><code>python -m pip install -r requirements.txt
+python analysis.py
+python -m pytest -q</code></pre>
+            <p>当前自动测试：<strong>6 passed</strong></p>
+            <div class="run-links">
+              <a href="analysis.py">analysis.py ↗</a>
+              <a href="test_reproduction.py">test_reproduction.py ↗</a>
+              <a href="requirements.txt">requirements.txt ↗</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section shell" id="downloads">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">07 · 资料与引用</span>
+            <h2>全部材料可下载与复核</h2>
+          </div>
+          <p>第三方论文、数据与补充材料保持原作者的 CC BY 4.0 归属。</p>
+        </div>
+
+        <div class="download-grid">
+          <a class="download-card" href="README_reproduction.md">
+            <span>报告</span>
+            <h3>中文完整复现报告</h3>
+            <p>方法、统计结果、质量问题和复现边界。</p>
+          </a>
+          <a class="download-card" href="outputs/published_vs_reproduced.csv">
+            <span>数据</span>
+            <h3>逐项结果对照表</h3>
+            <p>36 项论文值、重算值、相对误差和状态。</p>
+          </a>
+          <a class="download-card" href="raw%20data%20Di%20Lelio%20et%20al%202021.xls">
+            <span>原始数据</span>
+            <h3>Zenodo 实验工作簿</h3>
+            <p>原始菌丝生长、CFU、寿命、繁殖和存活表。</p>
+          </a>
+          <a class="download-card" href="SOURCE_AND_LICENSE.md">
+            <span>来源</span>
+            <h3>论文、数据与许可说明</h3>
+            <p>DOI、作者归属、CC BY 4.0 与引用信息。</p>
+          </a>
+        </div>
+
+        <div class="citation-box">
+          <div>
+            <span class="card-kicker">论文引用</span>
+            <p>
+              Di Lelio I, Coppola M, Comite E, et al. Temperature Differentially Influences
+              the Capacity of Trichoderma Species to Induce Plant Defense Responses in Tomato
+              Against Insect Pests. <i>Frontiers in Plant Science</i>. 2021;12:678830.
+            </p>
+          </div>
+          <div class="citation-links">
+            <a href="https://doi.org/10.3389/fpls.2021.678830" target="_blank" rel="noreferrer">
+              论文 DOI ↗
+            </a>
+            <a href="https://doi.org/10.5281/zenodo.7875721" target="_blank" rel="noreferrer">
+              数据 DOI ↗
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <strong>Trichoderma Temperature Reproduction</strong>
+          <span>开放数据 · 可重跑代码 · 透明记录不一致</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/cjh129/trichoderma-temperature-reproduction">GitHub</a>
+          <a href="https://github.com/cjh129/data-analysis-skill">分析 skill</a>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site/app.js" defer></script>
+  </body>
+</html>
