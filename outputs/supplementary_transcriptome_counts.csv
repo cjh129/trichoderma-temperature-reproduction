@@ -1,0 +1,5 @@
+category,rows_counted,paper_reported,matches
+Common up-regulated in P1 and T22,41,41,True
+Common down-regulated in P1 and T22,35,35,True
+Down in P1 and up in T22,73,73,True
+Up in P1 and down in T22,48,48,True

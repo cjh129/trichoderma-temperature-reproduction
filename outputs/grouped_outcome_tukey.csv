@@ -1,0 +1,16 @@
+endpoint,condition,group1,group2,mean_difference,p_adj,ci95_low,ci95_high,reject
+adult_longevity,20 C,Control,P1,-3.6921,0.0,-4.4137,-2.9705,True
+adult_longevity,20 C,Control,T22,-1.6117,0.0,-2.1585,-1.0649,True
+adult_longevity,20 C,P1,T22,2.0804,0.0,1.3408,2.82,True
+adult_longevity,25 C,Control,P1,-4.4881,0.0,-5.3503,-3.6259,True
+adult_longevity,25 C,Control,T22,-5.5968,0.0,-6.8392,-4.3544,True
+adult_longevity,25 C,P1,T22,-1.1087,0.1043,-2.3947,0.1773,False
+spodoptera_eggs_per_female,20 C,Control,P1,-684.3929,0.0013,-1102.2647,-266.521,True
+spodoptera_eggs_per_female,20 C,Control,T22,-257.3095,0.1928,-616.9564,102.3373,False
+spodoptera_eggs_per_female,20 C,P1,T22,427.0833,0.0837,-48.6847,902.8514,False
+spodoptera_eggs_per_female,25 C,Control,P1,-460.4714,0.0,-608.1039,-312.839,True
+spodoptera_eggs_per_female,25 C,Control,T22,-754.6714,0.0,-940.4382,-568.9046,True
+spodoptera_eggs_per_female,25 C,P1,T22,-294.2,0.0025,-489.4994,-98.9006,True
+aphid_offspring,25 C,Control,P1,-4.4364,0.9805,-62.4266,53.5539,False
+aphid_offspring,25 C,Control,T22,-54.7091,0.0674,-112.6993,3.2811,False
+aphid_offspring,25 C,P1,T22,-50.2727,0.0892,-106.8654,6.3199,False

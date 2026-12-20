@@ -1,0 +1,6 @@
+endpoint,condition,test,groups,k,n_total,df_between,df_within,statistic,p_value,effect_size,effect_size_name
+adult_longevity,20 C,one_way_anova,Control|T22|P1,3,68,2,65,79.83982204200709,3.117905554485999e-18,0.710699203459239,eta_squared
+adult_longevity,25 C,one_way_anova,Control|T22|P1,3,62,2,59,106.17340482123393,2.825889080941653e-20,0.7825660818428648,eta_squared
+spodoptera_eggs_per_female,20 C,one_way_anova,Control|T22|P1,3,24,2,21,8.81236951281396,0.0016642334050480183,0.45630700608575553,eta_squared
+spodoptera_eggs_per_female,25 C,one_way_anova,Control|T22|P1,3,29,2,26,61.86297977523366,1.305542932844157e-10,0.8263494181098477,eta_squared
+aphid_offspring,25 C,one_way_anova,Control|T22|P1,3,32,2,29,3.4474009662211973,0.0453746545425709,0.19208357648606336,eta_squared

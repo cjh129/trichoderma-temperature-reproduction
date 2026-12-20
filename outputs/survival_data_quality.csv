@@ -1,0 +1,13 @@
+experiment,group,rows,recorded_deaths,alive_based_deaths,mismatched_days,initial_n,final_alive
+Spodoptera littoralis 20 C,Control,32,1,1,0,32,31
+Spodoptera littoralis 20 C,T22,32,6,6,0,32,26
+Spodoptera littoralis 20 C,P1,32,10,10,0,32,22
+Spodoptera littoralis 25 C,Control,30,0,0,0,32,32
+Spodoptera littoralis 25 C,T22,30,25,25,0,32,7
+Spodoptera littoralis 25 C,P1,30,7,7,0,32,25
+Aphid 20 C,Control,27,48,48,0,50,2
+Aphid 20 C,T22,27,48,48,0,50,2
+Aphid 20 C,P1,27,50,50,0,50,0
+Aphid 25 C,Control,37,53,55,1,55,0
+Aphid 25 C,T22,37,56,55,1,55,0
+Aphid 25 C,P1,37,55,55,0,55,0

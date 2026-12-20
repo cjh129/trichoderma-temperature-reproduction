@@ -1,0 +1,33 @@
+experiment,method,comparison,chi_square,p_value
+Spodoptera littoralis 20 C,recorded_deaths_M,overall,8.552174732870006,0.013896929445703352
+Spodoptera littoralis 20 C,sensitivity_alive_drop_V,overall,8.552174732870006,0.013896929445703352
+Spodoptera littoralis 20 C,recorded_deaths_M,Control vs T22,4.077692609464568,0.043452958505374444
+Spodoptera littoralis 20 C,recorded_deaths_M,Control vs P1,8.958714615495738,0.002761491184661501
+Spodoptera littoralis 20 C,recorded_deaths_M,T22 vs P1,1.1651696864164824,0.2803959674007223
+Spodoptera littoralis 20 C,sensitivity_alive_drop_V,Control vs T22,4.077692609464568,0.043452958505374444
+Spodoptera littoralis 20 C,sensitivity_alive_drop_V,Control vs P1,8.958714615495738,0.002761491184661501
+Spodoptera littoralis 20 C,sensitivity_alive_drop_V,T22 vs P1,1.1651696864164824,0.2803959674007223
+Spodoptera littoralis 25 C,recorded_deaths_M,overall,53.20400175060968,2.7983228081563366e-12
+Spodoptera littoralis 25 C,sensitivity_alive_drop_V,overall,53.20400175060968,2.7983228081563366e-12
+Spodoptera littoralis 25 C,recorded_deaths_M,Control vs T22,41.430630378114856,1.221286857915265e-10
+Spodoptera littoralis 25 C,recorded_deaths_M,Control vs P1,7.742618631940257,0.00539325348614021
+Spodoptera littoralis 25 C,recorded_deaths_M,T22 vs P1,20.37631290135927,6.361233042233801e-06
+Spodoptera littoralis 25 C,sensitivity_alive_drop_V,Control vs T22,41.430630378114856,1.221286857915265e-10
+Spodoptera littoralis 25 C,sensitivity_alive_drop_V,Control vs P1,7.742618631940257,0.00539325348614021
+Spodoptera littoralis 25 C,sensitivity_alive_drop_V,T22 vs P1,20.37631290135927,6.361233042233801e-06
+Aphid 20 C,recorded_deaths_M,overall,5.782268071976047,0.05551322290934875
+Aphid 20 C,sensitivity_alive_drop_V,overall,5.782268071976047,0.05551322290934875
+Aphid 20 C,recorded_deaths_M,Control vs T22,0.08575949561858347,0.7696389315190602
+Aphid 20 C,recorded_deaths_M,Control vs P1,4.897506265971626,0.026895507571307313
+Aphid 20 C,recorded_deaths_M,T22 vs P1,3.608407441796261,0.05748814602830651
+Aphid 20 C,sensitivity_alive_drop_V,Control vs T22,0.08575949561858347,0.7696389315190602
+Aphid 20 C,sensitivity_alive_drop_V,Control vs P1,4.897506265971626,0.026895507571307313
+Aphid 20 C,sensitivity_alive_drop_V,T22 vs P1,3.608407441796261,0.05748814602830651
+Aphid 25 C,recorded_deaths_M,overall,15.103186734478033,0.0005252725079700685
+Aphid 25 C,sensitivity_alive_drop_V,overall,16.163986551443873,0.0003090543904378424
+Aphid 25 C,recorded_deaths_M,Control vs T22,11.343110165895823,0.0007572839234590909
+Aphid 25 C,recorded_deaths_M,Control vs P1,0.9389679787540208,0.3325433925016538
+Aphid 25 C,recorded_deaths_M,T22 vs P1,10.364335630305549,0.0012847312498538738
+Aphid 25 C,sensitivity_alive_drop_V,Control vs T22,12.118711462709038,0.0004991838496435611
+Aphid 25 C,sensitivity_alive_drop_V,Control vs P1,0.18637160918864157,0.6659538106118195
+Aphid 25 C,sensitivity_alive_drop_V,T22 vs P1,11.903467868453026,0.00056029534894498

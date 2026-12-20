@@ -1,0 +1,37 @@
+result_id,source,published_value,reproduced_value,relative_difference,status,note
+"radial_growth: 20 C, 24 h",Table 1 / Results text,1.19,1.1904761904761905,0.00040016006402564616,MATCH,
+"radial_growth: 25 C, 24 h",Table 1 / Results text,130.85,130.84615384615384,2.9393609829229813e-05,MATCH,
+"radial_growth: all four strain-temperature groups, 24 h",Table 1 / Results text,122.1,122.1038961038961,3.190912281826784e-05,MATCH,
+"radial_growth: 20 C, 48 h",Table 1 / Results text,21.55,21.551724137931036,8.000640051205915e-05,MATCH,
+"radial_growth: 25 C, 48 h",Table 1 / Results text,170.97,170.9664804469274,2.0585793253828716e-05,MATCH,
+"radial_growth: all four strain-temperature groups, 48 h",Table 1 / Results text,157.2,157.20300751879697,1.9131798962958893e-05,MATCH,
+"radial_growth: 20 C, 72 h",Table 1 / Results text,405.6,405.59999999999997,1.4014649620514797e-16,MATCH,
+"radial_growth: 25 C, 72 h",Table 1 / Results text,76.8,76.8,0.0,MATCH,
+"radial_growth: all four strain-temperature groups, 72 h",Table 1 / Results text,130.93,130.93333333333334,2.5458896611397706e-05,MATCH,
+soil CFU t: P1 vs T22 at 20 C,Results text / Figure 2,9.88,9.664527550972448,0.02180895233072399,MISMATCH,
+soil CFU t: T22 vs P1 at 25 C,Results text / Figure 2,14.632,14.631671087629366,2.2478975576395296e-05,MATCH,
+adult_longevity: 20 C (F),Results text / workbook,79.84,79.83982204200709,2.2289327770259816e-06,MATCH,
+adult_longevity: 25 C (KW),Results text / workbook,46.34,46.341043552703994,2.2519480017053476e-05,MATCH,
+spodoptera_eggs_per_female: 20 C (F),Results text / workbook,13.59,8.81236951281396,0.351554855569245,MISMATCH,
+spodoptera_eggs_per_female: 25 C (F),Results text / workbook,61.86,61.86297977523366,4.816966106792752e-05,MATCH,
+aphid_offspring: 25 C (F),Results text / workbook,3.447,3.4474009662211973,0.00011632324374738318,MATCH,
+log-rank: Spodoptera littoralis 20 C overall,Results text / workbook,16.8,8.552174732870006,0.4909419801863092,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 20 C Control vs T22,Results text / workbook,3.098,4.077692609464568,0.31623389588914386,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 20 C Control vs P1,Results text / workbook,13.58,8.958714615495738,0.340300838328738,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 20 C T22 vs P1,Results text / workbook,5.676,1.1651696864164824,0.794719928397378,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 25 C overall,Results text / workbook,31.55,53.20400175060968,0.6863391997023669,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 25 C Control vs T22,Results text / workbook,23.12,41.430630378114856,0.7919822827904348,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 25 C Control vs P1,Results text / workbook,5.335,7.742618631940257,0.45128746615562454,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Spodoptera littoralis 25 C T22 vs P1,Results text / workbook,11.9,20.37631290135927,0.7122952017948966,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 20 C overall,Results text / workbook,6.74,5.782268071976047,0.14209672522610586,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 20 C Control vs T22,Results text / workbook,0.1031,0.08575949561858347,0.16819111912140183,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 20 C Control vs P1,Results text / workbook,4.898,4.897506265971626,0.00010080319076637724,MATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 20 C T22 vs P1,Results text / workbook,3.666,3.608407441796261,0.01570991767696096,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 25 C overall,Results text / workbook,15.68,16.163986551443873,0.030866489250247035,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 25 C Control vs T22,Results text / workbook,11.45,12.118711462709038,0.05840274783485058,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 25 C Control vs P1,Results text / workbook,0.1273,0.18637160918864157,0.46403463620299745,MISMATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+log-rank: Aphid 25 C T22 vs P1,Results text / workbook,11.92,11.903467868453026,0.0013869237874978165,MATCH,"Uses the observed alive series (V), which is internally coherent for all groups."
+transcriptome table count: Common up-regulated in P1 and T22,Supplementary Table 3,41.0,41.0,0.0,MATCH,"Counted data rows after excluding title, blank line, and column headings."
+transcriptome table count: Common down-regulated in P1 and T22,Supplementary Table 3,35.0,35.0,0.0,MATCH,"Counted data rows after excluding title, blank line, and column headings."
+transcriptome table count: Down in P1 and up in T22,Supplementary Table 3,73.0,73.0,0.0,MATCH,"Counted data rows after excluding title, blank line, and column headings."
+transcriptome table count: Up in P1 and down in T22,Supplementary Table 3,48.0,48.0,0.0,MATCH,"Counted data rows after excluding title, blank line, and column headings."
